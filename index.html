@@ -1,0 +1,50 @@
+<!doctype html><html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nysse Exaucé Kaya | Portfolio ingénierie</title><style>:root{--ink:#16364b;--muted:#526574;--accent:#087f83;--bg:#f3f6f7}*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,sans-serif;color:var(--ink);background:var(--bg)}header,main,footer{max-width:1050px;margin:auto;padding:28px}nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}a{color:var(--accent)}nav a{margin-right:15px}header{padding-top:24px}.hero{background:#112e43;color:white;padding:44px;border-radius:14px;margin-top:24px}.hero p{color:#d7e5ed}.eyebrow{letter-spacing:.13em;font-size:12px;font-weight:700;color:#9ad5d4}h1{font-size:clamp(28px,5vw,47px);line-height:1.15;margin:12px 0}h2{font-size:26px;margin-top:30px}h3{line-height:1.3}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}article{background:white;border:1px solid #dce5e9;border-radius:12px;padding:24px}small{color:var(--muted)}.tag{font-size:12px;font-weight:bold;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;margin:12px 0}dt,dd{margin:0}dd{font-weight:bold;text-align:right;max-width:100%;overflow-wrap:anywhere}details{margin-top:12px}summary{cursor:pointer;color:var(--accent);font-weight:bold}footer{color:var(--muted);font-size:14px}video{width:100%}svg{width:100%;height:auto} </style></head>
+
+<body>
+
+<header>
+<nav><strong>NYSSE EXAUCÉ KAYA</strong><div><a href="#projets">Projets</a><a href="#recherche">Recherche</a><a href="https://github.com/Nyssek">GitHub</a></div></nav>
+
+<section class="hero"><div class="eyebrow">PORTFOLIO TECHNIQUE</div><h1>Électronique de puissance<br> & systèmes embarqués</h1><p>Ingénieur diplômé du CESI. Conception électronique, simulation, dimensionnement et validation expérimentale.</p></section>
+</header>
+
+<main>
+<h2 id="projets">Réalisations personnelles</h2>
+<p>Calculs, simulations et mesures issus de mes travaux personnels.</p><div class="grid">
+<article><span class="tag">Simulation et mesures</span>
+<h3>Caractérisation d’un filtre RC passe-bas</h3>
+<svg viewBox="0 0 300 94" role="img" aria-label="Filtre RC passe-bas avec résistance série et condensateur vers la masse"><g stroke="#16364b" stroke-width="2" fill="none"><path d="M14 30 H63 L68 22 78 38 88 22 98 38 108 22 118 30 H275 M173 30 V53 M156 53 H190 M156 61 H190 M173 61 V76 M158 76 H188 M163 81 H183 M168 86 H178"/></g><g font-size="11" fill="#16364b"><text x="14" y="18">Vin</text><text x="78" y="15">R</text><text x="193" y="60">C</text><text x="253" y="18">Vout</text></g></svg>
+<dl><dt>Résistance mesurée</dt><dd>9,91 kΩ</dd><dt>Capacité mesurée</dt><dd>10,95 nF</dd><dt>Phase mesurée à 1 kHz</dt><dd>−33,9°</dd></dl>
+
+<details><summary>Démarche technique</summary><p>Comparaison des calculs, de la simulation LTspice et des mesures à l’oscilloscope. Étude de l’effet d’une charge sur la réponse du filtre.</p></details>
+</article>
+
+<article><span class="tag">Simulation · PSIM</span>
+<h3>Onduleur triphasé SPWM</h3>
+<svg viewBox="0 0 300 94" role="img" aria-label="Schéma de principe : bus continu, onduleur et charge triphasée"><g fill="#e6f1f3" stroke="#087f83"><rect x="3" y="22" width="78" height="50" rx="5"/><rect x="111" y="22" width="78" height="50" rx="5"/><rect x="219" y="22" width="78" height="50" rx="5"/></g><g font-size="11" text-anchor="middle" fill="#16364b"><text x="42" y="43">Bus DC</text><text x="42" y="57">48 V</text><text x="150" y="50">Onduleur</text><text x="258" y="43">Charge</text><text x="258" y="57">triphasée</text></g><path d="M81 47 H111 M189 47 H219" stroke="#16364b" stroke-width="2"/></svg>
+<dl><dt>Bus DC simulé</dt><dd>48 V</dd><dt>Fréquence PWM simulée</dt><dd>10 kHz</dd><dt>Alimentation de laboratoire</dt><dd>30 V max.</dd></dl>
+
+<details><summary>Démarche technique</summary><p>Étude des tensions composées, courants RMS et spectres FFT. Charge résistive équilibrée de 15 Ω par phase. Les paramètres à 48 V concernent uniquement la simulation PSIM. Un prototype basse tension adapté à l’alimentation disponible (30 V maximum) reste à concevoir et à valider.</p></details>
+
+<details><summary>Matériel disponible pour les futurs essais</summary><p><strong>Panneau photovoltaïque Enjoysolar Eco Line ES5M36</strong></p>
+<dl><dt>Puissance nominale (STC)</dt><dd>5 W</dd><dt>Vmp / Imp</dt><dd>18,3 V / 0,28 A</dd><dt>Voc / Isc</dt><dd>22,5 V / 0,30 A</dd></dl>
+<p><strong>Batterie TECNID 23724</strong></p>
+<dl><dt>Technologie</dt><dd>Plomb étanche</dd><dt>Tension / capacité</dt><dd>12 V / 2,2 Ah</dd><dt>Énergie nominale théorique</dt><dd>26,4 Wh</dd></dl>
+<p>Matériel à étudier pour une future architecture énergétique. Aucun essai ni raccordement au convertisseur n’est présenté comme réalisé.</p></details>
+</article>
+
+<article><span class="tag">Projet à venir</span>
+<h3>Communication SPI entre FPGA et STM32</h3>
+</article>
+</div>
+<h2 id="recherche">Intérêts de recherche</h2>
+
+<article>
+<h3>Convertisseurs de puissance modulaires</h3>
+<p>Technologies PCB, interconnexions, éléments parasites, fiabilité, caractérisation électrique et thermique, réparabilité et analyse du cycle de vie.</p></article>
+</main>
+
+<footer>© Nysse Exaucé KAYA · Travaux personnels uniquement. Aucun document confidentiel d’employeur.</footer>
+</body>
+</html>
