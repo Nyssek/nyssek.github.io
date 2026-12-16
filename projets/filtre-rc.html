@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Filtre RC passe-bas | Nysse Exaucé KAYA</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f6f7;
+            color: #16364b;
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        header {
+            background-color: #112e43;
+            color: white;
+            padding: 35px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-top: 20px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #087f83;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #dddddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #112e43;
+            color: white;
+        }
+
+        a {
+            color: #087f83;
+        }
+
+        img, video {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #526574;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <a href="../index.html">← Retour au portfolio</a>
+
+    <header>
+        <p>ÉLECTRONIQUE ANALOGIQUE</p>
+        <h1>Caractérisation d'un filtre RC passe-bas</h1>
+        <p>Étude théorique, simulation et validation expérimentale.</p>
+    </header>
+
+    <section>
+        <h2>1. Objectifs du projet</h2>
+
+        <ul>
+            <li>Comprendre le fonctionnement d'un filtre RC.</li>
+            <li>Déterminer sa fréquence de coupure.</li>
+            <li>Étudier le gain et le déphasage.</li>
+            <li>Comparer les calculs, les simulations et les mesures.</li>
+            <li>Analyser l'influence d'une charge résistive.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>2. Cahier des charges</h2>
+
+        <table>
+            <tr>
+                <th>Paramètre</th>
+                <th>Valeur nominale</th>
+            </tr>
+            <tr>
+                <td>Résistance R</td>
+                <td>10 kΩ</td>
+            </tr>
+            <tr>
+                <td>Capacité C</td>
+                <td>10 nF</td>
+            </tr>
+            <tr>
+                <td>Fréquence de coupure théorique</td>
+                <td>1,59 kHz</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>3. Étude théorique</h2>
+
+        <p>Fonction de transfert :</p>
+
+        <p>H(jω) = 1 / (1 + jωRC)</p>
+
+        <p>Fréquence de coupure :</p>
+
+        <p>fc = 1 / (2πRC)</p>
+
+        <p>Le filtre atténue les composantes hautes fréquences
+        tout en conservant les composantes basses fréquences.</p>
+    </section>
+
+    <section>
+        <h2>4. Simulation sous LTspice</h2>
+
+        <ul>
+            <li>Analyse fréquentielle AC.</li>
+            <li>Diagrammes de Bode.</li>
+            <li>Analyse temporelle.</li>
+            <li>Influence d'une charge résistive.</li>
+        </ul>
+
+        <!-- Ajouter les captures LTspice ici -->
+    </section>
+
+    <section>
+        <h2>5. Validation expérimentale</h2>
+
+        <p>Matériel utilisé :</p>
+
+        <ul>
+            <li>Oscilloscope OWON SDS1104.</li>
+            <li>Générateur de fonctions JDS6600.</li>
+            <li>LCR-mètre GR4070L.</li>
+            <li>Résistances et condensateurs.</li>
+            <li>Plaque d'expérimentation.</li>
+        </ul>
+
+        <!-- Ajouter les photographies du montage ici -->
+    </section>
+
+    <section>
+        <h2>6. Premiers résultats</h2>
+
+        <table>
+            <tr>
+                <th>Paramètre</th>
+                <th>Mesure</th>
+            </tr>
+            <tr>
+                <td>Résistance mesurée</td>
+                <td>9,91 kΩ</td>
+            </tr>
+            <tr>
+                <td>Capacité mesurée</td>
+                <td>10,95 nF</td>
+            </tr>
+            <tr>
+                <td>Déphasage relevé à 1 kHz</td>
+                <td>-33,9°</td>
+            </tr>
+        </table>
+
+        <p>Les conditions détaillées de mesure et les courbes
+        expérimentales seront documentées progressivement.</p>
+    </section>
+
+    <section>
+        <h2>7. Conclusion</h2>
+
+        <p>Cette étude permet de confronter la modélisation
+        théorique d'un filtre analogique à son comportement
+        expérimental et d'analyser les écarts observés.</p>
+    </section>
+
+</main>
+
+<footer>
+    © Nysse Exaucé KAYA — Portfolio technique
+</footer>
+
+</body>
+</html>
